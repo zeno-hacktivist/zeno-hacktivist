@@ -1,5 +1,5 @@
 # 💫 About Me:
-A passionate Cybersecurity and IOT Hacking learner.<br>I’m currently working on a Cyberdeck.
+A passionate Developer and IOT Hacking learner.
 
 
 ## 🌐 Socials:
